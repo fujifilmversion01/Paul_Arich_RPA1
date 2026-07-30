@@ -1,0 +1,6 @@
+D:\公司程式開發\7.久裕\FY22-045_營三處_久裕企業_Uipath專案開發_物流出貨流程_周正修\SourceCode\trunk\ArichHelper_改失敗要調整\logMessage.cs\bin\Release\logMessage.cs.dll
+D:\公司程式開發\7.久裕\FY22-045_營三處_久裕企業_Uipath專案開發_物流出貨流程_周正修\SourceCode\trunk\ArichHelper_改失敗要調整\logMessage.cs\bin\Release\logMessage.cs.pdb
+D:\公司程式開發\7.久裕\FY22-045_營三處_久裕企業_Uipath專案開發_物流出貨流程_周正修\SourceCode\trunk\ArichHelper_改失敗要調整\logMessage.cs\obj\Release\logMessage.csproj.AssemblyReference.cache
+D:\公司程式開發\7.久裕\FY22-045_營三處_久裕企業_Uipath專案開發_物流出貨流程_周正修\SourceCode\trunk\ArichHelper_改失敗要調整\logMessage.cs\obj\Release\logMessage.csproj.CoreCompileInputs.cache
+D:\公司程式開發\7.久裕\FY22-045_營三處_久裕企業_Uipath專案開發_物流出貨流程_周正修\SourceCode\trunk\ArichHelper_改失敗要調整\logMessage.cs\obj\Release\logMessage.cs.dll
+D:\公司程式開發\7.久裕\FY22-045_營三處_久裕企業_Uipath專案開發_物流出貨流程_周正修\SourceCode\trunk\ArichHelper_改失敗要調整\logMessage.cs\obj\Release\logMessage.cs.pdb
